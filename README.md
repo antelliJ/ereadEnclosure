@@ -5,7 +5,7 @@ An expansion on [my ereader project](https://github.com/antelliJ/EPUB-Ereader) m
 
 
 ## Purpose
-I found that my existing enclosure was just really bulky since it was all connected through jumper cables, and since I was using an old DVD player (Philips PET741M/37) as the shell there was still lots of empty room. When I got my hands on a commercial ereader I realized that I could definitely make it smaller so it would be more comfortable to carry around
+I found that my existing enclosure was just really bulky since it was all connected through jumper cables, and since I was using an old DVD player (Philips PET741M/37) as still had lots of empty room. When I got my hands on a commercial ereader I realized that I could definitely make it smaller so it would be more comfortable to carry around, and that's where I decided to make a board to make it much more compact.
 
 
 ## Usage and info
