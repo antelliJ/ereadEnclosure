@@ -14,14 +14,20 @@ Charging and data goes through a single usb c cable, an improvement frmo before 
 The schematic uses pin headers as placeholders for things like the switch and SPI sd card module, so ensure you choose what you need when designing it.
 
 ### Expanded PCB
-[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FantelliJ%2FereadEnclosure%2Ftree%2Fmain%2FPCB)
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FantelliJ%2FereadEnclosure%2Ftree%2Fmain%2FPCB%2FPCB-Expanded)
 <img width="526" height="418" alt="Screenshot 2026-11-01 194429" src="https://github.com/user-attachments/assets/12c62f89-4b3e-4850-b5e1-f8bc8bca0363" />
 
 <img width="722" height="677" alt="Screenshot 2026-11-01 194445" src="https://github.com/user-attachments/assets/b37eb141-a059-41cd-b788-a3673929ef86" />
 
 
 ### Minimal PCB
-(reduces production price and overall footprint)
+(reduces production price and overall footprint. This is the version used in the BOM below)
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FantelliJ%2FereadEnclosure%2Ftree%2Fmain%2FPCB%2FPCB-Minimized)
+<img width="270" height="322" alt="Screenshot 2026-12-05 215208" src="https://github.com/user-attachments/assets/1877fb66-04d0-491c-8432-52c865c254ee" />
+
+<img width="475" height="419" alt="Screenshot 2026-12-05 215237" src="https://github.com/user-attachments/assets/b341324f-513c-4e52-b918-02816ac24436" />
+
+
 
 ### File structure
 `\PCB\` includes files relevant for the schematic, PCB design, and manufacturing. 
